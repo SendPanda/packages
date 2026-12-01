@@ -43,7 +43,7 @@ Resources (use --env PROJECT_OR_ENVIRONMENT to override the default)
   emails send --from A --to B[,C] --subject S (--html-file F | --text-file F | --template ID) [--attach F[,F]] | list | get ID
   webhooks list | create URL [--events a,b] | delete ID   (events include email.received)
   inbox [status] | domain add|verify|rm NAME | add local@domain | check DOMAIN | messages MAILBOX [--cursor C]
-        | read MESSAGE_ID | rm MAILBOX_ID | rm-message MESSAGE_ID     Incoming mail (paid plans)
+        | read MESSAGE_ID | rm MAILBOX_ID | rm-message MESSAGE_ID     Incoming mail (every plan; Free is 1 mailbox and 128 MB)
 
 Everything else
   api METHOD PATH [--data JSON|@file] [--env ...]     Any API endpoint as you
